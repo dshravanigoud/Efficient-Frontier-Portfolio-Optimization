@@ -75,21 +75,21 @@ The final output was plotted as an **Efficient Frontier** chart, showing how exp
 ### Data Preparation, Correlation Matrix, and Variance/Covariance Matrix
 This sheet shows the raw analytical setup, including correlation coefficients, annualized return metrics, monthly returns, and the variance/covariance matrix used in optimization.
 
-![Efficient Frontier Data](images/efficient-frontier-data.png)
+![Efficient Frontier Data](images/EfficientFrontierData.png)
 
 ---
 
 ### Portfolio Optimization Table and Solver Output
 This sheet shows the optimized weights for each target portfolio mean, along with the corresponding portfolio sigma and return values.
 
-![Efficient Frontier Optimization Table](images/efficient-frontier-optimization.png)
+![Efficient Frontier Optimization Table](images/EfficientFrontierOptimizationTable.png)
 
 ---
 
 ### Final Efficient Frontier Chart
 This chart visualizes the optimized portfolios and the return-risk trade-off across the frontier.
 
-![Efficient Frontier Chart](images/efficient-frontier-chart.png)
+![Efficient Frontier Chart](images/EfficientFrontierChart.png)
 
 ---
 
